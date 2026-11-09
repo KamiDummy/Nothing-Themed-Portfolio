@@ -1,13 +1,13 @@
 import Link from "next/link";
-import Moon from "./icons/moon";
+import ThemeToggle from "./theme-toggle";
 
 export default function Header() {
   return (
     <header className="w-full px-3 py-4 items-center flex justify-between">
       <nav className="flex gap-6 ">
         <Link
-          href="/home"
-          className="text-foreground transition-colors text-3xl font-heading font-extrabold  hover:text-muted-foreground"
+          href="/"
+          className="text-foreground transition-colors text-3xl font-heading  hover:text-muted-foreground"
         >
           home
         </Link>
@@ -24,7 +24,7 @@ export default function Header() {
           studies
         </Link>
       </nav>
-      <Moon className="size-8 text-foreground hover:text-primary" />
+      <ThemeToggle />
     </header>
   );
 }
