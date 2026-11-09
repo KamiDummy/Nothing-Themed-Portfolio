@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Doto } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import Header from "@/components/header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,7 +33,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <div className="mx-auto w-full px-4 md:w-3/5 max-w-6xl h-screen bg-amber-400">
+          <div className="mx-auto w-full px-4 md:w-3/5 max-w-6xl h-screen bg-background">
+            <Header />
+
             {children}
           </div>
         </ThemeProvider>
