@@ -7,6 +7,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-bg-from: var(--bg-from);
+  --color-bg-to: var(--bg-to);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-doto);
@@ -50,6 +52,8 @@
 
 :root {
   --background: #f4f4f4;
+  --bg-from: #f9f9f9;
+  --bg-to: #f4f4f4;
   --foreground: #000000;
   --card: #ffffff;
   --card-foreground: #000000;
@@ -84,23 +88,25 @@
 }
 
 .dark {
-  --background: #000000;
+  --background: #1c1c1c;
+  --bg-from: #161616;
+  --bg-to: #1c1c1c;
   --foreground: #ffffff;
-  --card: #0a0a0a;
+  --card: #242424;
   --card-foreground: #ffffff;
-  --popover: #0a0a0a;
+  --popover: #242424;
   --popover-foreground: #ffffff;
   --primary: oklch(0.65 0.23 27);
   --primary-foreground: #ffffff;
-  --secondary: #1a1a1a;
+  --secondary: #2a2a2a;
   --secondary-foreground: #ffffff;
-  --muted: #1a1a1a;
+  --muted: #2a2a2a;
   --muted-foreground: #b1b3b3;
-  --accent: #1a1a1a;
+  --accent: #2a2a2a;
   --accent-foreground: #ffffff;
   --destructive: oklch(0.704 0.191 22.216);
-  --border: #2a2a2a;
-  --input: #2a2a2a;
+  --border: #3a3a3a;
+  --input: #3a3a3a;
   --ring: oklch(0.65 0.23 27);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
@@ -122,7 +128,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-radial from-bg-from to-bg-to to-78% bg-fixed text-foreground;
   }
   html {
     @apply font-sans;

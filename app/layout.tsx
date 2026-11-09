@@ -31,8 +31,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${doto.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-          {children}
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+          <div className="mx-auto w-full px-4 md:w-3/5 max-w-6xl h-screen bg-amber-400">
+            {children}
+          </div>
         </ThemeProvider>
       </body>
     </html>
