@@ -33,9 +33,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <div className="mx-auto w-full px-4 md:w-3/5 max-w-6xl h-screen bg-background">
+          <div className="mx-auto flex  flex-col w-full px-4 md:w-3/5 max-w-[90%] min-h-screen md:max-w-[80%] bg-background">
+            md:max-w-[80%]
             <Header />
-
             {children}
           </div>
         </ThemeProvider>
