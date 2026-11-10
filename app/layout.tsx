@@ -31,10 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${doto.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <div className="mx-auto flex  flex-col w-full px-4 md:w-3/5 max-w-[90%] min-h-screen md:max-w-[80%] bg-background">
-            md:max-w-[80%]
+          <div className="mx-auto flex  min-h-screen md:max-w-[80%] max-w-[90%] bg-background">
             <Header />
             {children}
           </div>
