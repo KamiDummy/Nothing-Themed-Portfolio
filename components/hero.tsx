@@ -1,3 +1,5 @@
+import Socials from "./socials";
+
 export default function Hero() {
   return (
     <div className="mx-auto max-w-6xl space-y-12 px-0 py-8 md:space-y-16 md:px-4 md:py-12">
@@ -9,6 +11,7 @@ export default function Hero() {
           i am a Software developer, recently graduated from George Brown College, located in
           toronto, passionate about web development and eager to make it to Big Tech
         </p>
+        <Socials />
       </section>
     </div>
   );
