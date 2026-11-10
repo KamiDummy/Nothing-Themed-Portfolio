@@ -4,7 +4,7 @@ export default function Hero() {
       <h1 className="text-foreground mt-3 text-4xl font-heading font-semibold ">
         hi, im <span className="text-primary font-extrabold">Artur</span>
       </h1>
-      <p className="font-heading font-semibold max-w-prose">
+      <p className="font-heading text-lg font-bold max-w-prose">
         i am a Software developer, recently graduated from George Brown College, Im passionate about
         web development and eager to make it to Big Tech
       </p>
