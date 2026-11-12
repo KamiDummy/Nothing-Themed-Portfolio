@@ -10,7 +10,7 @@ import StackBox from "./stack-box";
 
 export default function Stack() {
   return (
-    <div className="grid grid-cols-4 gap-4">
+    <div className="grid grid-cols-4 gap-4 lg:mr-50">
       <StackBox icon={FastApi} stack={"fastapi"} />
       <StackBox icon={Express} stack={"express"} />
       <StackBox icon={NextJs} stack={"nextjs"} />
