@@ -1,0 +1,63 @@
+import * as React from "react";
+const Mongo = ({ dot = 6.5, ...props }: React.SVGProps<SVGSVGElement> & { dot?: number }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 246" {...props}>
+    <circle cx={123} cy={25} r={dot} fill="currentColor" />
+    <circle cx={109} cy={39} r={dot} fill="currentColor" />
+    <circle cx={123} cy={39} r={dot} fill="currentColor" />
+    <circle cx={137} cy={39} r={dot} fill="currentColor" />
+    <circle cx={109} cy={53} r={dot} fill="currentColor" />
+    <circle cx={123} cy={53} r={dot} fill="currentColor" />
+    <circle cx={137} cy={53} r={dot} fill="currentColor" />
+    <circle cx={95} cy={67} r={dot} fill="currentColor" />
+    <circle cx={109} cy={67} r={dot} fill="currentColor" />
+    <circle cx={123} cy={67} r={dot} fill="currentColor" />
+    <circle cx={137} cy={67} r={dot} fill="currentColor" />
+    <circle cx={151} cy={67} r={dot} fill="currentColor" />
+    <circle cx={95} cy={81} r={dot} fill="currentColor" />
+    <circle cx={109} cy={81} r={dot} fill="currentColor" />
+    <circle cx={137} cy={81} r={dot} fill="currentColor" />
+    <circle cx={151} cy={81} r={dot} fill="currentColor" />
+    <circle cx={81} cy={95} r={dot} fill="currentColor" />
+    <circle cx={95} cy={95} r={dot} fill="currentColor" />
+    <circle cx={109} cy={95} r={dot} fill="currentColor" />
+    <circle cx={137} cy={95} r={dot} fill="currentColor" />
+    <circle cx={151} cy={95} r={dot} fill="currentColor" />
+    <circle cx={165} cy={95} r={dot} fill="currentColor" />
+    <circle cx={81} cy={109} r={dot} fill="currentColor" />
+    <circle cx={95} cy={109} r={dot} fill="currentColor" />
+    <circle cx={109} cy={109} r={dot} fill="currentColor" />
+    <circle cx={137} cy={109} r={dot} fill="currentColor" />
+    <circle cx={151} cy={109} r={dot} fill="currentColor" />
+    <circle cx={165} cy={109} r={dot} fill="currentColor" />
+    <circle cx={81} cy={123} r={dot} fill="currentColor" />
+    <circle cx={95} cy={123} r={dot} fill="currentColor" />
+    <circle cx={109} cy={123} r={dot} fill="currentColor" />
+    <circle cx={137} cy={123} r={dot} fill="currentColor" />
+    <circle cx={151} cy={123} r={dot} fill="currentColor" />
+    <circle cx={165} cy={123} r={dot} fill="currentColor" />
+    <circle cx={81} cy={137} r={dot} fill="currentColor" />
+    <circle cx={95} cy={137} r={dot} fill="currentColor" />
+    <circle cx={109} cy={137} r={dot} fill="currentColor" />
+    <circle cx={137} cy={137} r={dot} fill="currentColor" />
+    <circle cx={151} cy={137} r={dot} fill="currentColor" />
+    <circle cx={165} cy={137} r={dot} fill="currentColor" />
+    <circle cx={95} cy={151} r={dot} fill="currentColor" />
+    <circle cx={109} cy={151} r={dot} fill="currentColor" />
+    <circle cx={137} cy={151} r={dot} fill="currentColor" />
+    <circle cx={151} cy={151} r={dot} fill="currentColor" />
+    <circle cx={95} cy={165} r={dot} fill="currentColor" />
+    <circle cx={109} cy={165} r={dot} fill="currentColor" />
+    <circle cx={123} cy={165} r={dot} fill="currentColor" />
+    <circle cx={137} cy={165} r={dot} fill="currentColor" />
+    <circle cx={151} cy={165} r={dot} fill="currentColor" />
+    <circle cx={109} cy={179} r={dot} fill="currentColor" />
+    <circle cx={123} cy={179} r={dot} fill="currentColor" />
+    <circle cx={137} cy={179} r={dot} fill="currentColor" />
+    <circle cx={109} cy={193} r={dot} fill="currentColor" />
+    <circle cx={123} cy={193} r={dot} fill="currentColor" />
+    <circle cx={137} cy={193} r={dot} fill="currentColor" />
+    <circle cx={123} cy={207} r={dot} fill="currentColor" />
+    <circle cx={123} cy={221} r={dot} fill="currentColor" />
+  </svg>
+);
+export default Mongo;
