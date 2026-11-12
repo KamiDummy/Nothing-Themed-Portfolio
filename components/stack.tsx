@@ -18,7 +18,7 @@ export default function Stack() {
       <StackBox icon={Mongo} stack={"mongo"} />
       <StackBox icon={Tailwind} stack={"tailwind"} />
       <StackBox icon={TypeScript} stack={"typescript"} />
-      <StackBox icon={ReactIcon} stack={"React"} />
+      <StackBox icon={ReactIcon} stack={"react"} />
     </div>
   );
 }
