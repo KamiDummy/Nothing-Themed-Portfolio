@@ -1,6 +1,5 @@
 import Hero from "@/components/hero";
 import Stack from "@/components/stack";
-import StackBox from "@/components/stack-box";
 
 export default function Home() {
   return (
