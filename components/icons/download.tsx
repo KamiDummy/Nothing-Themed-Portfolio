@@ -1,6 +1,6 @@
 import * as React from "react";
 const Download = ({ dot = 6.5, ...props }: React.SVGProps<SVGSVGElement> & { dot?: number }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 154" {...props}>
+  <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 154 154" {...props}>
     <circle cx={77} cy={7} r={dot} fill="currentColor" />
     <circle cx={77} cy={21} r={dot} fill="currentColor" />
     <circle cx={77} cy={35} r={dot} fill="currentColor" />
