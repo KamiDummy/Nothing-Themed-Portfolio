@@ -25,7 +25,9 @@ export default function Project({ src, alt, name, description, tags }: ProjectPr
       <p>{description}</p>
       <div>
         {tags.map((tag) => (
-          <span key={tag}>{tag} </span>
+          <span className="font-extrabold text-xs font-heading" key={tag}>
+            {tag}{" "}
+          </span>
         ))}
       </div>
     </a>

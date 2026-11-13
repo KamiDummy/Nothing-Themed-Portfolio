@@ -1,5 +1,4 @@
 import Hero from "@/components/hero";
-import Project from "@/components/project";
 import ProjectGrid from "@/components/project-grid";
 import Stack from "@/components/stack";
 
