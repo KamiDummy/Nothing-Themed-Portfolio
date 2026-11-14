@@ -1,17 +1,17 @@
+import Link from "next/link";
 import Project from "./project";
-import { Button } from "./ui/button";
-
+// TODO: add better styling and interactivity
 export default function ProjectGrid() {
   return (
     <section>
       <div className="flex justify-between mb-2">
         <h2 className="text-3xl font-extrabold font-heading">My projects</h2>
-        <Button
-          variant={"ghost"}
+        <Link
+          href="/projects"
           className="underline text-xl font-extrabold font-heading hover:text-primary"
         >
           View more
-        </Button>
+        </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <Project
