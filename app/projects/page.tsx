@@ -37,7 +37,7 @@ export default function Projects() {
     },
   ];
   return (
-    <div className="flex flex-wrap">
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
       {projects.map(({ title, description, tags, github, liveUrl, image_url }) => (
         <ProjectCard
           name={title}
