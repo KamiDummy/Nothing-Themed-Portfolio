@@ -8,7 +8,7 @@ interface ProjectProps {
   tags: string[];
 }
 
-export default function Project({ src, alt, name, description, tags }: ProjectProps) {
+export default function ProjectCard({ src, alt, name, description, tags }: ProjectProps) {
   return (
     <a className="border-foreground border-dotted border-2  group block overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
       <div className="overflow-hidden ">
@@ -26,7 +26,7 @@ export default function Project({ src, alt, name, description, tags }: ProjectPr
       <div>
         {tags.map((tag) => (
           <span className="font-extrabold text-xs font-heading" key={tag}>
-            {tag}{" "}
+            {tag}
           </span>
         ))}
       </div>
