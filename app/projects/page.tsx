@@ -12,7 +12,7 @@ export default function Projects() {
       image_url: "/projects/snoopify.webp",
     },
     {
-      title: "Snoopify",
+      title: "Snoopify2",
       description: "Spotify clone",
       tags: ["fastapi, socketio"],
       github: "",
@@ -20,7 +20,7 @@ export default function Projects() {
       image_url: "/projects/snoopify.webp",
     },
     {
-      title: "Snoopify",
+      title: "Snoopify3",
       description: "Spotify clone",
       tags: ["fastapi, socketio"],
       github: "",
@@ -28,7 +28,7 @@ export default function Projects() {
       image_url: "/projects/snoopify.webp",
     },
     {
-      title: "Snoopify",
+      title: "Snoopify4",
       description: "Spotify clone",
       tags: ["fastapi, socketio"],
       github: "",
@@ -37,17 +37,21 @@ export default function Projects() {
     },
   ];
   return (
-    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {projects.map(({ title, description, tags, github, liveUrl, image_url }) => (
-        <ProjectCard
-          name={title}
-          description={description}
-          alt={title}
-          src={image_url}
-          tags={tags}
-          key={title}
-        />
-      ))}
+    <div className="space-y-8">
+      <h1 className="text-foreground font-heading font-extrabold text-6xl">Projects</h1>
+
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map(({ title, description, tags, github, liveUrl, image_url }) => (
+          <ProjectCard
+            name={title}
+            description={description}
+            alt={title}
+            src={image_url}
+            tags={tags}
+            key={title}
+          />
+        ))}
+      </div>
     </div>
   );
 }
