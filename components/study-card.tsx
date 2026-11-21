@@ -23,7 +23,7 @@ export default function StudyCard({ src, alt, name, href }: StudyProps) {
         />
       </div>
 
-      <h3 className="text-foreground font-heading font-extrabold text-3xl my-3">{name}</h3>
+      <h3 className=" font-heading font-extrabold text-3xl my-3">{name}</h3>
     </a>
   );
 }

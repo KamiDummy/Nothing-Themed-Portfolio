@@ -18,7 +18,7 @@ export default function Studies() {
   ];
   return (
     <div className="space-y-8">
-      <h1 className="text-foreground font-heading font-extrabold text-6xl">Studies</h1>
+      <h1 className="font-heading font-extrabold text-6xl">Studies</h1>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {studies.map(({ src, alt, name, href }) => (

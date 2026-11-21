@@ -7,19 +7,19 @@ export default function Header() {
       <nav className="flex gap-3 sm:gap-6 ">
         <Link
           href="/"
-          className="text-foreground transition-colors text-2xl sm:text-3xl font-heading  hover:text-muted-foreground"
+          className=" transition-colors text-2xl sm:text-3xl font-heading  hover:text-muted-foreground"
         >
           home
         </Link>
         <Link
           href="/projects"
-          className="text-foreground transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
+          className=" transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
         >
           projects
         </Link>
         <Link
           href="/studies"
-          className="text-foreground transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
+          className=" transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
         >
           studies
         </Link>

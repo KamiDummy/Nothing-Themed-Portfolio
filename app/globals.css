@@ -128,7 +128,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-radial from-bg-from to-bg-to to-85% bg-fixed text-foreground;
+    @apply text-foreground;
   }
   html {
     @apply font-sans;
