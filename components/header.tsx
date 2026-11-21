@@ -3,7 +3,7 @@ import ThemeToggle from "./theme-toggle";
 
 export default function Header() {
   return (
-    <header className="w-full sticky top-0 z-10 px-3 py-3 sm:py-4  flex items-center justify-between">
+    <header className="sticky top-0 z-10 flex h-24 items-center justify-between px-3 pb-10 backdrop-blur-[10px] [mask:linear-gradient(#000,#000,#0000)]">
       <nav className="flex gap-3 sm:gap-6 ">
         <Link
           href="/"
