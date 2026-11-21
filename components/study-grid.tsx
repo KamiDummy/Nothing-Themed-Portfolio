@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Study from "./study-box";
+import Study from "./study-card";
 // TODO: add better styling and interactivity
 export default function StudyGrid() {
   return (
@@ -14,8 +14,18 @@ export default function StudyGrid() {
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        <Study src="/projects/snoopify.webp" alt="snoopify preview" name="Snoopify" />
-        <Study src="/projects/snoopify.webp" alt="snoopify preview" name="Snoopify" />
+        <Study
+          src="/projects/snoopify.webp"
+          alt="snoopify preview"
+          name="Diploma"
+          href="https://google.com"
+        />
+        <Study
+          src="/projects/snoopify.webp"
+          alt="snoopify preview"
+          name="FCC"
+          href="https://google.com"
+        />
       </div>
     </section>
   );
