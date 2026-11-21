@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Project from "./project";
+import ProjectCard from "./project";
 // TODO: add better styling and interactivity
 export default function ProjectGrid() {
   return (
@@ -14,14 +14,14 @@ export default function ProjectGrid() {
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        <Project
+        <ProjectCard
           src="/projects/snoopify.webp"
           alt="snoopify preview"
           description="bla"
           name="Snoopify"
           tags={["react", "express"]}
         />
-        <Project
+        <ProjectCard
           src="/projects/snoopify.webp"
           alt="snoopify preview"
           description="bla"
