@@ -127,8 +127,25 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
-    @apply bg-radial from-bg-from to-bg-to to-85% bg-fixed text-foreground;
+    --cols: 4;
+    --cell-size: calc((100vw - 4rem) / var(--cols));
+
+    @apply bg-background text-foreground bg-fixed;
+    background-image: radial-gradient(
+      circle,
+      color-mix(in oklab, var(--foreground) 30%, transparent) 1px,
+      transparent 1.5px
+    );
+    background-size: var(--cell-size) var(--cell-size);
+    background-position: calc(2rem - var(--cell-size) / 2) calc(2rem - var(--cell-size) / 2);
+  }
+
+  @media (min-width: 768px) {
+    body {
+      --cols: 12;
+    }
   }
   html {
     @apply font-sans;

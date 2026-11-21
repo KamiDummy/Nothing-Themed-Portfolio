@@ -3,7 +3,7 @@ import Socials from "./socials";
 export default function Hero() {
   return (
     <section className="space-y-5 px-4 md:px-0">
-      <h1 className="text-foreground text-4xl font-heading font-semibold ">
+      <h1 className=" text-4xl font-heading font-semibold ">
         hi, im <span className="text-primary font-extrabold">Artur</span>
       </h1>
       <p className="font-heading text-lg font-semibold leading-relaxed max-w-prose">

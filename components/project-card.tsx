@@ -23,7 +23,7 @@ export default function ProjectCard({ src, alt, name, description, tags }: Proje
       </div>
 
       <div className="flex justify-between items-center ">
-        <h3 className="text-foreground font-heading font-extrabold text-3xl my-3">{name}</h3>
+        <h3 className=" font-heading font-extrabold text-3xl my-3">{name}</h3>
         <div className="grid grid-cols-2 gap-3 ">
           {/* TODO: demo icon and href */}
           <Github />
