@@ -3,23 +3,23 @@ import ThemeToggle from "./theme-toggle";
 
 export default function Header() {
   return (
-    <header className="w-full sticky top-0 z-10 px-3 py-3 sm:py-4  flex items-center justify-between">
+    <header className="sticky top-0 z-10 flex h-24 items-center justify-between px-3 pb-10 backdrop-blur-[10px] [mask:linear-gradient(#000,#000,#0000)]">
       <nav className="flex gap-3 sm:gap-6 ">
         <Link
           href="/"
-          className=" transition-colors text-2xl sm:text-3xl font-heading  hover:text-muted-foreground"
+          className="transition-colors text-1xl sm:text-2xl md:text-3xl  hover:text-muted-foreground font-heading font-extrabold  tracking-wide"
         >
           home
         </Link>
         <Link
           href="/projects"
-          className=" transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
+          className=" transition-colors text-1xl sm:text-2xl md:text-3xl  hover:text-muted-foreground font-heading font-extrabold  tracking-wide"
         >
           projects
         </Link>
         <Link
           href="/studies"
-          className=" transition-colors text-2xl sm:text-3xl font-heading hover:text-muted-foreground"
+          className="transition-colors text-1xl sm:text-2xl md:text-3xl  hover:text-muted-foreground font-heading font-extrabold tracking-wide"
         >
           studies
         </Link>
