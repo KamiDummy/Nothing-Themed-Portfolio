@@ -9,7 +9,7 @@ export default function Socials() {
       <a href="https://github.com/kamidummy" className="inline-flex hover:text-primary">
         {/* TODO: STYLE THE SEPARATORS ADD IMAGE */}
         <Github className="mr-2" />
-        <span className=" ml-1 font-2xl font-heading">Github</span>
+        <span className=" ml-1 font-2xl font-extrabold font-heading">Github</span>
       </a>
       <Separator orientation="vertical" />
 
