@@ -154,6 +154,7 @@
 
 .font-heading {
   font-variation-settings: "ROND" 100;
+  -webkit-text-stroke: 0.5px currentColor;
 }
 @layer base {
   button:not(:disabled),
