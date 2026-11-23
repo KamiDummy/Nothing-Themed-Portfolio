@@ -20,7 +20,7 @@ export default function ProjectGrid() {
           description="nothing themed portfolio website, written in next.js without any ai written code"
           name="Nothing Portfolio"
           tags={["next.js", "tailwind"]}
-          href="#"
+          website="#"
           github="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
         />
         <ProjectCard
@@ -29,7 +29,7 @@ export default function ProjectGrid() {
           description="Spotify themed music app, with music playback, realtime music activity and chat between users "
           name="Snoopify"
           tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
-          href="https://snoopify.kamidummy.com"
+          website="https://snoopify.kamidummy.com"
           github="https://github.com/KamiDummy/snoopify"
         />
       </div>

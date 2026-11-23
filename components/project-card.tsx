@@ -7,7 +7,7 @@ interface ProjectProps {
   name: string;
   description: string;
   tags: string[];
-  href: string;
+  website: string;
   github?: string;
 }
 
@@ -17,22 +17,20 @@ export default function ProjectCard({
   name,
   description,
   tags,
-  href,
+  website,
   github,
 }: ProjectProps) {
   return (
-    <a
-      href={href}
-      className="bg-card hover:border-foreground border-card  border  block hover:scale-101 cursor-pointer overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
-    >
+    <div className=" relative  bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
       <div className="overflow-hidden ">
         <Image src={src} alt={alt} height={550} width={300} className="aspect-video w-full " />
       </div>
 
       <div className="flex justify-between items-center ">
         <h3 className="font-heading font-extrabold text-3xl my-3">{name}</h3>
+
         {github && (
-          <a href={github} className="hover:text-primary">
+          <a href={github} className="relative z-8 hover:text-primary">
             <Github />
           </a>
         )}
@@ -46,6 +44,7 @@ export default function ProjectCard({
           </span>
         ))}
       </div>
-    </a>
+      <a href={website} className="hover:text-primary after:absolute after:inset-0"></a>
+    </div>
   );
 }
