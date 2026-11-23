@@ -15,21 +15,21 @@ export default function ProjectGrid() {
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
-          src="/projects/portfolio.webp"
+          image_url="/projects/portfolio.webp"
           alt="portfolio website preview"
           description="nothing themed portfolio website, written in next.js without any ai written code"
           name="Nothing Portfolio"
           tags={["next.js", "tailwind"]}
-          website="#"
+          liveUrl="#"
           github="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
         />
         <ProjectCard
-          src="/projects/snoopify.webp"
+          image_url="/projects/snoopify.webp"
           alt="snoopify preview"
           description="Spotify themed music app, with music playback, realtime music activity and chat between users "
           name="Snoopify"
           tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
-          website="https://snoopify.kamidummy.com"
+          liveUrl="https://snoopify.kamidummy.com"
           github="https://github.com/KamiDummy/snoopify"
         />
       </div>
