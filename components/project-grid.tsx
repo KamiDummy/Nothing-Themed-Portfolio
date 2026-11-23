@@ -18,7 +18,7 @@ export default function ProjectGrid() {
           image_url="/projects/portfolio.webp"
           alt="portfolio website preview"
           description="nothing themed portfolio website, written in next.js without any ai written code"
-          name="Nothing Portfolio"
+          title="Nothing Portfolio"
           tags={["next.js", "tailwind"]}
           liveUrl="#"
           github="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
@@ -27,7 +27,7 @@ export default function ProjectGrid() {
           image_url="/projects/snoopify.webp"
           alt="snoopify preview"
           description="Spotify themed music app, with music playback, realtime music activity and chat between users "
-          name="Snoopify"
+          title="Snoopify"
           tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
           liveUrl="https://snoopify.kamidummy.com"
           github="https://github.com/KamiDummy/snoopify"
