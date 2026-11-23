@@ -7,22 +7,35 @@ interface ProjectProps {
   name: string;
   description: string;
   tags: string[];
+  href: string;
+  github?: string;
 }
 
-export default function ProjectCard({ src, alt, name, description, tags }: ProjectProps) {
+export default function ProjectCard({
+  src,
+  alt,
+  name,
+  description,
+  tags,
+  href,
+  github,
+}: ProjectProps) {
   return (
-    <a className=" bg-card hover:border-foreground border-card  border  block hover:scale-101  overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
+    <a
+      href={href}
+      className="bg-card hover:border-foreground border-card  border  block hover:scale-101 cursor-pointer overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
+    >
       <div className="overflow-hidden ">
         <Image src={src} alt={alt} height={550} width={300} className="aspect-video w-full " />
       </div>
 
       <div className="flex justify-between items-center ">
-        <h3 className=" font-heading font-extrabold text-3xl my-3">{name}</h3>
-        <div className="grid grid-cols-2 gap-3 ">
-          {/* TODO: demo icon and href */}
-          <Github />
-          <Github />
-        </div>
+        <h3 className="font-heading font-extrabold text-3xl my-3">{name}</h3>
+        {github && (
+          <a href={github} className="hover:text-primary">
+            <Github />
+          </a>
+        )}
       </div>
 
       <p>{description}</p>
