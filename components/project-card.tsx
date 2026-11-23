@@ -28,7 +28,7 @@ export default function ProjectCard({ src, alt, name, description, tags }: Proje
       <p>{description}</p>
       <div className="mt-3">
         {tags.map((tag) => (
-          <span className="font-extrabold text-xs font-mono" key={tag}>
+          <span className="text-xs font-mono" key={tag}>
             {tag + " "}
           </span>
         ))}
