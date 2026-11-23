@@ -40,7 +40,7 @@ export default function ProjectsList() {
       github: "https://github.com/KamiDummy/adventure_game_ai",
       liveUrl: "https://adventure.kamidummy.com",
       alt: "adventure game preview",
-      image_url: "/projects/snoopify.webp",
+      image_url: "/projects/adventure.webp",
     },
   ];
 
