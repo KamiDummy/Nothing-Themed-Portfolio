@@ -11,15 +11,9 @@ interface ProjectProps {
 
 export default function ProjectCard({ src, alt, name, description, tags }: ProjectProps) {
   return (
-    <a className="border-foreground border-dotted border-2  group block overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
+    <a className=" bg-card hover:border-foreground border-card border group block overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
       <div className="overflow-hidden ">
-        <Image
-          src={src}
-          alt={alt}
-          height={550}
-          width={300}
-          className="aspect-video w-full border-dotted border border-foreground"
-        />
+        <Image src={src} alt={alt} height={550} width={300} className="aspect-video w-full" />
       </div>
 
       <div className="flex justify-between items-center ">
