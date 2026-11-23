@@ -8,7 +8,7 @@ export default function ProjectGrid() {
         <h2 className="text-3xl font-extrabold font-heading">My projects</h2>
         <Link
           href="/projects"
-          className="underline text-xl font-extrabold font-heading hover:text-primary"
+          className="underline text-xl flex items-center  font-mono hover:text-primary"
         >
           View more
         </Link>
