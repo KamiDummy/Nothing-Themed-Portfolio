@@ -15,18 +15,18 @@ export default function ProjectGrid() {
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
-          src="/projects/snoopify.webp"
-          alt="snoopify preview"
-          description="bla"
-          name="Snoopify"
-          tags={["react", "express"]}
+          src="/projects/portfolio.webp"
+          alt="portfolio website preview"
+          description="nothing themed portfolio website, written in next.js without any ai written code"
+          name="Nothing Portfolio"
+          tags={["next.js", "tailwind"]}
         />
         <ProjectCard
           src="/projects/snoopify.webp"
           alt="snoopify preview"
-          description="bla"
+          description="Spotify themed music app, with music playback, realtime music activity and chat between users "
           name="Snoopify"
-          tags={["react", "express"]}
+          tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
         />
       </div>
     </section>
