@@ -42,6 +42,16 @@ export default function ProjectsList() {
       alt: "adventure game preview",
       image_url: "/projects/adventure.webp",
     },
+    {
+      title: "NotALawyer",
+      description:
+        "An application that uses self hosted ai to read an uploaded document, query the law vector database and reference it in the document",
+      tags: ["fastapi", "react", "postgres", "pgvector"],
+      github: "https://github.com/KamiDummy/amd-act-3",
+      liveUrl: "https://amd.kamidummy.com",
+      alt: "NotALawyer preview",
+      image_url: "/projects/notalawyer.webp",
+    },
   ];
 
   return (
