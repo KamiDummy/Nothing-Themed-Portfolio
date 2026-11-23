@@ -7,7 +7,7 @@ interface ProjectProps {
   description: string;
   tags: string[];
   github?: string;
-  liveUrl?: string;
+  liveUrl: string;
   image_url: string;
 }
 
