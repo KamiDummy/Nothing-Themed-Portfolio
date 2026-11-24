@@ -23,7 +23,7 @@ export default function Achievements() {
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {achievements.map(({ imageUrl, alt, title, liveUrl }) => (
           <AchievementCard
-            name={title}
+            title={title}
             alt={alt}
             imageUrl={imageUrl}
             key={title}
