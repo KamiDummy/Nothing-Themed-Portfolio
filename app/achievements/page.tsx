@@ -4,10 +4,10 @@ import type { Achievement } from "../types";
 export default function Achievements() {
   const achievements: Achievement[] = [
     {
-      imageUrl: "/projects/snoopify.webp",
-      alt: "George Brown Preview",
-      title: "Ontario Advanced Diploma",
-      liveUrl: "https://google.com",
+      imageUrl: "/achievements/diploma.webp",
+      alt: "Diploma preview",
+      title: "Computer Programming diploma",
+      liveUrl: "/achievements/diploma.webp",
     },
     {
       imageUrl: "/projects/snoopify.webp",

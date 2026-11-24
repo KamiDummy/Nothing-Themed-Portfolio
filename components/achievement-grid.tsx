@@ -15,16 +15,16 @@ export default function AchievementGrid() {
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <AchievementCard
-          imageUrl="/projects/snoopify.webp"
-          alt="snoopify preview"
-          title="Diploma"
-          liveUrl="https://google.com"
+          imageUrl="/achievements/diploma.webp"
+          alt="diploma preview"
+          title="Diploma in Computer Programming And Analysis"
+          liveUrl="/achievements/diploma.webp"
         />
         <AchievementCard
-          imageUrl="/projects/snoopify.webp"
-          alt="snoopify preview"
-          title="FCC"
-          liveUrl="https://google.com"
+          imageUrl="/achievements/amd-hackathon.webp"
+          alt="amd hackathon preview"
+          title="AMD AI HACKATHON"
+          liveUrl="https://lablab.build/u/@KamiDummy/ai-hackathons/amd-developer-hackathon-act-iii/certificate"
         />
       </div>
     </section>
