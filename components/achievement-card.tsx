@@ -11,19 +11,13 @@ export default function AchievementCard({ imageUrl, alt, name, liveUrl }: Achiev
   return (
     <a
       href={liveUrl}
-      className="border-foreground border-dotted border-2  group block overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
+      className="bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
     >
       <div className="overflow-hidden ">
-        <Image
-          src={imageUrl}
-          alt={alt}
-          height={550}
-          width={300}
-          className="aspect-video w-full border-dotted border border-foreground"
-        />
+        <Image src={imageUrl} alt={alt} height={550} width={300} className="aspect-video w-full " />
       </div>
 
-      <h3 className=" font-heading font-extrabold text-3xl my-3">{name}</h3>
+      <h3 className="font-heading font-extrabold text-3xl mt-5">{name}</h3>
     </a>
   );
 }
