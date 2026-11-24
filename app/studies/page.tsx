@@ -1,28 +1,28 @@
-import type { Studies } from "../types";
-import StudyCard from "@/components/study-card";
+import AchievementCard from "@/components/achievement-card";
+import type { Achievement } from "../types";
 
-export default function Studies() {
-  const studies: Studies[] = [
+export default function Achievements() {
+  const achievements: Achievement[] = [
     {
-      src: "/projects/snoopify.webp",
+      imageUrl: "/projects/snoopify.webp",
       alt: "snoopify preview",
       name: "FCC",
-      href: "https://google.com",
+      liveUrl: "https://google.com",
     },
     {
-      src: "/projects/snoopify.webp",
+      imageUrl: "/projects/snoopify.webp",
       alt: "snoopify preview",
       name: "Diploma",
-      href: "https://google.com",
+      liveUrl: "https://google.com",
     },
   ];
   return (
     <div className="space-y-8">
-      <h1 className="font-heading font-extrabold text-6xl">Studies</h1>
+      <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {studies.map(({ src, alt, name, href }) => (
-          <StudyCard name={name} alt={alt} src={src} key={name} href={href} />
+        {achievements.map(({ imageUrl, alt, name, liveUrl }) => (
+          <AchievementCard name={name} alt={alt} imageUrl={imageUrl} key={name} liveUrl={liveUrl} />
         ))}
       </div>
     </div>

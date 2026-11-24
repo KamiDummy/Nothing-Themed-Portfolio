@@ -18,10 +18,10 @@ export default function Header() {
           projects
         </Link>
         <Link
-          href="/studies"
+          href="/achievements"
           className="transition-colors text-1xl sm:text-2xl md:text-3xl  hover:text-muted-foreground font-heading font-extrabold tracking-wide"
         >
-          studies
+          achievements
         </Link>
       </nav>
       <ThemeToggle />{" "}

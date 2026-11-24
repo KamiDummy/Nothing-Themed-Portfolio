@@ -1,7 +1,7 @@
 import Hero from "@/components/hero";
 import ProjectGrid from "@/components/project-grid";
 import Stack from "@/components/stack";
-import StudyGrid from "@/components/study-grid";
+import AchievementGrid from "@/components/achievement-grid";
 
 export default function Home() {
   return (
@@ -10,7 +10,7 @@ export default function Home() {
         <Hero />
         <Stack />
         <ProjectGrid />
-        <StudyGrid />
+        <AchievementGrid />
       </div>
     </main>
   );

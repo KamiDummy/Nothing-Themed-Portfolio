@@ -8,9 +8,9 @@ export type Project = {
   image_url: string;
 };
 
-export type Studies = {
-  src: string;
+export type Achievement = {
+  imageUrl: string;
   alt: string;
   name: string;
-  href: string;
+  liveUrl: string;
 };

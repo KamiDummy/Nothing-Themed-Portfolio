@@ -1,21 +1,21 @@
 import Image from "next/image";
 
-interface StudyProps {
-  src: string;
+interface AchievementProps {
+  imageUrl: string;
   alt: string;
   name: string;
-  href: string;
+  liveUrl: string;
 }
 
-export default function StudyCard({ src, alt, name, href }: StudyProps) {
+export default function AchievementCard({ imageUrl, alt, name, liveUrl }: AchievementProps) {
   return (
     <a
-      href={href}
+      href={liveUrl}
       className="border-foreground border-dotted border-2  group block overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
     >
       <div className="overflow-hidden ">
         <Image
-          src={src}
+          src={imageUrl}
           alt={alt}
           height={550}
           width={300}
