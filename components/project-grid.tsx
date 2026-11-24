@@ -8,25 +8,29 @@ export default function ProjectGrid() {
         <h2 className="text-3xl font-extrabold font-heading">My projects</h2>
         <Link
           href="/projects"
-          className="underline text-xl font-extrabold font-heading hover:text-primary"
+          className="underline text-xl flex items-center  font-mono hover:text-primary"
         >
           View more
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
-          src="/projects/snoopify.webp"
-          alt="snoopify preview"
-          description="bla"
-          name="Snoopify"
-          tags={["react", "express"]}
+          image_url="/projects/portfolio.webp"
+          alt="portfolio website preview"
+          description="nothing themed portfolio website, written in next.js without any ai written code"
+          title="Nothing Portfolio"
+          tags={["next.js", "tailwind"]}
+          liveUrl="#"
+          github="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
         />
         <ProjectCard
-          src="/projects/snoopify.webp"
+          image_url="/projects/snoopify.webp"
           alt="snoopify preview"
-          description="bla"
-          name="Snoopify"
-          tags={["react", "express"]}
+          description="Spotify themed music app, with music playback, realtime music activity and chat between users "
+          title="Snoopify"
+          tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
+          liveUrl="https://snoopify.kamidummy.com"
+          github="https://github.com/KamiDummy/snoopify"
         />
       </div>
     </section>
