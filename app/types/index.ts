@@ -11,6 +11,6 @@ export type Project = {
 export type Achievement = {
   imageUrl: string;
   alt: string;
-  name: string;
+  title: string;
   liveUrl: string;
 };

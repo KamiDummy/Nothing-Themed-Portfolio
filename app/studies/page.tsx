@@ -5,14 +5,14 @@ export default function Achievements() {
   const achievements: Achievement[] = [
     {
       imageUrl: "/projects/snoopify.webp",
-      alt: "snoopify preview",
-      name: "FCC",
+      alt: "George Brown Preview",
+      title: "Ontario Advanced Diploma",
       liveUrl: "https://google.com",
     },
     {
       imageUrl: "/projects/snoopify.webp",
       alt: "snoopify preview",
-      name: "Diploma",
+      title: "Diploma",
       liveUrl: "https://google.com",
     },
   ];
@@ -21,8 +21,14 @@ export default function Achievements() {
       <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {achievements.map(({ imageUrl, alt, name, liveUrl }) => (
-          <AchievementCard name={name} alt={alt} imageUrl={imageUrl} key={name} liveUrl={liveUrl} />
+        {achievements.map(({ imageUrl, alt, title, liveUrl }) => (
+          <AchievementCard
+            name={title}
+            alt={alt}
+            imageUrl={imageUrl}
+            key={title}
+            liveUrl={liveUrl}
+          />
         ))}
       </div>
     </div>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Study from "./achievement-card";
+import AchievementCard from "./achievement-card";
 
 export default function AchievementGrid() {
   return (
@@ -14,16 +14,16 @@ export default function AchievementGrid() {
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        <Study
+        <AchievementCard
           imageUrl="/projects/snoopify.webp"
           alt="snoopify preview"
-          name="Diploma"
+          title="Diploma"
           liveUrl="https://google.com"
         />
-        <Study
+        <AchievementCard
           imageUrl="/projects/snoopify.webp"
           alt="snoopify preview"
-          name="FCC"
+          title="FCC"
           liveUrl="https://google.com"
         />
       </div>

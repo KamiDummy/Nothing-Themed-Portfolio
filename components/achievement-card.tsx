@@ -3,11 +3,11 @@ import Image from "next/image";
 interface AchievementProps {
   imageUrl: string;
   alt: string;
-  name: string;
+  title: string;
   liveUrl: string;
 }
 
-export default function AchievementCard({ imageUrl, alt, name, liveUrl }: AchievementProps) {
+export default function AchievementCard({ imageUrl, alt, title, liveUrl }: AchievementProps) {
   return (
     <a
       href={liveUrl}
@@ -17,7 +17,7 @@ export default function AchievementCard({ imageUrl, alt, name, liveUrl }: Achiev
         <Image src={imageUrl} alt={alt} height={550} width={300} className="aspect-video w-full " />
       </div>
 
-      <h3 className="font-heading font-extrabold text-3xl mt-5">{name}</h3>
+      <h3 className="font-heading font-extrabold text-3xl mt-5">{title}</h3>
     </a>
   );
 }
