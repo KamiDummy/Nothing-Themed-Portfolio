@@ -1,4 +1,3 @@
-import CopyEmail from "./copy-email";
 import Github from "./icons/github";
 import Linkedin from "./icons/linkedin";
 import MailIcon from "./icons/mail";
@@ -20,7 +19,6 @@ export default function Footer() {
           <Linkedin />
         </a>
         <a href="mailto:krosh.inci@gmail.com" className="inline-flex hover:text-primary">
-          {" "}
           <MailIcon />
         </a>
       </div>
