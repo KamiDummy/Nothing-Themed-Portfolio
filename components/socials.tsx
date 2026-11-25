@@ -5,7 +5,7 @@ import PixelSeparator from "./pixel-separator";
 
 export default function Socials() {
   return (
-    <div className="flex gap-4">
+    <div className="flex flex-wrap gap-4">
       <a href="https://github.com/kamidummy" className="inline-flex hover:text-primary">
         {/* ADD Resume */}
         <Github className="mr-2" />

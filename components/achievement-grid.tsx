@@ -5,12 +5,12 @@ export default function AchievementGrid() {
   return (
     <section>
       <div className="flex justify-between mb-2">
-        <h2 className="text-3xl font-extrabold font-heading">My achievements</h2>
+        <h2 className="text-3xl sm:text-4xl font-extrabold font-heading">Achievements</h2>
         <Link
           href="/achievements"
-          className="underline text-xl flex items-center  font-mono hover:text-primary"
+          className="underline text-xl sm:text-2xl flex items-center  font-mono hover:text-primary"
         >
-          View more
+          view more
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -21,7 +21,7 @@ export default function AchievementGrid() {
           year="2026"
         />
         <AchievementCard
-          title="AMD AI HACKATHON"
+          title="AMD AI Hackathon"
           liveUrl="https://lablab.build/u/@KamiDummy/ai-hackathons/amd-developer-hackathon-act-iii/certificate"
           year="2026"
           issuer="LabLab"
