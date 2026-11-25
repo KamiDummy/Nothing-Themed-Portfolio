@@ -1,16 +1,28 @@
+import CopyEmail from "./copy-email";
 import Github from "./icons/github";
+import Linkedin from "./icons/linkedin";
+import MailIcon from "./icons/mail";
 
 export default function Footer() {
   return (
-    <footer className="border-dashed border-foreground border-2  flex h-auto flex-col items-center justify-center gap-y-3 rounded-lg p-5 text-sm md:flex-row md:justify-between md:gap-y-0">
-      <div>© 2026 Artur Kamus</div>
-      <div>
-        <div className="flex gap-x-3">
+    <footer className="flex h-auto flex-col items-center justify-center gap-y-3 rounded-lg p-5 text-sm md:flex-row md:justify-between md:gap-y-0">
+      <div className="font-mono">© 2026 Artur Kamus</div>
+      <div className="flex gap-4">
+        <a href="https://github.com/kamidummy" className="inline-flex hover:text-primary">
+          {/* ADD Resume */}
           <Github />
-          <Github />
-          <Github />
-          <Github />
-        </div>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/artur-kamus-3486a2451/"
+          className="inline-flex hover:text-primary"
+        >
+          <Linkedin />
+        </a>
+        <a href="mailto:krosh.inci@gmail.com" className="inline-flex hover:text-primary">
+          {" "}
+          <MailIcon />
+        </a>
       </div>
     </footer>
   );
