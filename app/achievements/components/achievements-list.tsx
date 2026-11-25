@@ -5,7 +5,7 @@ import PixelSeparator from "@/components/pixel-separator";
 export default function AchievementsList() {
   const education: Achievement[] = [
     {
-      title: "Ontario advanced diploma in Computer Programming and Analysis",
+      title: "Ontario Advanced Diploma in Computer Programming and Analysis",
       liveUrl: "/achievements/diploma.webp",
       issuer: "George Brown Polytechnic",
       year: "2026",
@@ -19,7 +19,7 @@ export default function AchievementsList() {
   ];
   const certifications: Achievement[] = [
     {
-      title: "AMD AI HACKATHON",
+      title: "AMD AI Hackathon",
       liveUrl:
         "https://lablab.build/u/@KamiDummy/ai-hackathons/amd-developer-hackathon-act-iii/certificate",
       year: "2026",
