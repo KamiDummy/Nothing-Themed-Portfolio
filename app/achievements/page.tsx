@@ -74,9 +74,9 @@ export default function Achievements() {
     <main className="flex-1 px-0 py-8 md:px-5">
       <div className="space-y-8">
         <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-12">
           <div>
-            <div className="flex items-center gap-4 mb-2">
+            <div className="flex items-center  mb-2">
               <h2 className="font-heading font-extrabold text-3xl">Education</h2>
               <PixelSeparator className="flex-1 w-auto" />
             </div>
@@ -84,12 +84,14 @@ export default function Achievements() {
               {renderAchievements(education)}
             </div>
           </div>
-          <div className="flex items-center gap-4 mb-2">
-            <h2 className="font-heading font-extrabold text-3xl">Education</h2>
-            <PixelSeparator className="flex-1 w-auto" />
-          </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {renderAchievements(certifications)}
+          <div>
+            <div className="flex items-center  mb-2">
+              <h2 className="font-heading font-extrabold text-3xl">Certifications</h2>
+              <PixelSeparator className="flex-1 w-auto" />
+            </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {renderAchievements(certifications)}
+            </div>
           </div>
         </div>
       </div>
