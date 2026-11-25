@@ -9,8 +9,8 @@ export type Project = {
 };
 
 export type Achievement = {
-  imageUrl: string;
-  alt: string;
+  issuer: string;
+  year: string;
   title: string;
   liveUrl: string;
 };

@@ -1,23 +1,23 @@
 import Image from "next/image";
 
 interface AchievementProps {
-  imageUrl: string;
-  alt: string;
+  year: string;
   title: string;
+  issuer: string;
   liveUrl: string;
 }
 
-export default function AchievementCard({ imageUrl, alt, title, liveUrl }: AchievementProps) {
+export default function AchievementCard({ year, title, issuer, liveUrl }: AchievementProps) {
   return (
     <a
       href={liveUrl}
-      className="bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
+      className="bg-card hover:border-foreground flex flex-col justify-between gap-4 border-card  border hover:scale-101 overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5"
     >
-      <div className="overflow-hidden ">
-        <Image src={imageUrl} alt={alt} height={550} width={300} className="aspect-video w-full " />
+      <h3 className="text-3xl  font-heading font-extrabold">{title}</h3>
+      <div className="flex justify-between">
+        <p>{issuer}</p>
+        <p className="font-mono">{year}</p>
       </div>
-
-      <h3 className="font-heading font-extrabold text-3xl mt-5">{title}</h3>
     </a>
   );
 }

@@ -2,35 +2,37 @@ import AchievementCard from "@/components/achievement-card";
 import type { Achievement } from "../types";
 
 export default function Achievements() {
-  const achievements: Achievement[] = [
+  const education: Achievement[] = [
     {
-      imageUrl: "/achievements/diploma.webp",
-      alt: "Diploma preview",
-      title: "Computer Programming diploma",
+      title: "Ontario advanced diploma in Computer Programming and Analysis",
       liveUrl: "/achievements/diploma.webp",
+      issuer: "George Brown Polytechnic",
+      year: "2026",
     },
     {
-      imageUrl: "/projects/snoopify.webp",
-      alt: "snoopify preview",
-      title: "Diploma",
-      liveUrl: "https://google.com",
+      title: "Dean Honour Letters",
+      liveUrl: "/achievements/dean_letters.pdf",
+      issuer: "George Brown Polytechnic",
+      year: "2024-2026",
     },
   ];
-  return (
-    <div className="space-y-8">
-      <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
+  function renderAchievements(achievements: Achievement[]) {
+    return achievements.map(({ title, liveUrl, issuer, year }) => (
+      <AchievementCard key={title} title={title} liveUrl={liveUrl} issuer={issuer} year={year} />
+    ));
+  }
 
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {achievements.map(({ imageUrl, alt, title, liveUrl }) => (
-          <AchievementCard
-            title={title}
-            alt={alt}
-            imageUrl={imageUrl}
-            key={title}
-            liveUrl={liveUrl}
-          />
-        ))}
+  return (
+    <main className="flex-1 px-0 py-8 md:px-5">
+      <div className="space-y-8">
+        <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
+        <div>
+          <p className="font-heading font-extrabold text-3xl">Education</p>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {renderAchievements(education)}
+          </div>
+        </div>
       </div>
-    </div>
+    </main>
   );
 }
