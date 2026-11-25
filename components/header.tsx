@@ -24,7 +24,7 @@ export default function Header() {
           achievements
         </Link>
       </nav>
-      <ThemeToggle />{" "}
+      <ThemeToggle />
     </header>
   );
 }
