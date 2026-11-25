@@ -74,7 +74,6 @@ export default function AchievementsList() {
       <div>
         <div className="flex items-center gap-1 mb-2">
           <h2 className="font-heading font-extrabold text-3xl">Education</h2>
-          <PixelSeparator className="flex-1 w-auto" />
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {renderAchievements(education)}
@@ -83,7 +82,6 @@ export default function AchievementsList() {
       <div>
         <div className="flex items-center  mb-2">
           <h2 className="font-heading font-extrabold text-3xl">Certifications </h2>
-          <PixelSeparator className="flex-1 w-auto" />
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {renderAchievements(certifications)}
