@@ -1,4 +1,3 @@
-import { Separator } from "./ui/separator";
 import Github from "./icons/github";
 import Linkedin from "./icons/linkedin";
 import CopyEmail from "./copy-email";
