@@ -5,7 +5,7 @@ import PixelSeparator from "@/components/pixel-separator";
 export default function Achievements() {
   const education: Achievement[] = [
     {
-      title: "Ontario advanced diploma in Computer Programming and Analysis",
+      title: "Ontario Advanced Diploma in Computer Programming and Analysis",
       liveUrl: "/achievements/diploma.webp",
       issuer: "George Brown Polytechnic",
       year: "2026",
@@ -19,7 +19,7 @@ export default function Achievements() {
   ];
   const certifications: Achievement[] = [
     {
-      title: "AMD AI HACKATHON",
+      title: "AMD AI Hackathon",
       liveUrl:
         "https://lablab.build/u/@KamiDummy/ai-hackathons/amd-developer-hackathon-act-iii/certificate",
       year: "2026",
@@ -73,7 +73,7 @@ export default function Achievements() {
   return (
     <main className="flex-1 px-0 py-8 md:px-5">
       <div className="space-y-8">
-        <h1 className="font-heading font-extrabold text-6xl">Achievements</h1>
+        <h1 className="font-heading font-extrabold text-4xl sm:text-6xl">Achievements</h1>
         <div className="flex flex-col gap-12">
           <div>
             <div className="flex items-center  mb-2">

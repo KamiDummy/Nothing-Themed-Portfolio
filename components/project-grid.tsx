@@ -5,12 +5,12 @@ export default function ProjectGrid() {
   return (
     <section>
       <div className="flex justify-between mb-2">
-        <h2 className="text-3xl font-extrabold font-heading">My projects</h2>
+        <h2 className="text-3xl sm:text-4xl font-extrabold font-heading">Projects</h2>
         <Link
           href="/projects"
-          className="underline text-xl flex items-center  font-mono hover:text-primary"
+          className="underline text-xl sm:text-2xl flex items-center  font-mono hover:text-primary"
         >
-          View more
+          view more
         </Link>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">

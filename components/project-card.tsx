@@ -21,7 +21,7 @@ export default function ProjectCard({
   github,
 }: ProjectProps) {
   return (
-    <div className=" relative  bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
+    <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
       <div className="overflow-hidden ">
         <Image
           src={image_url}
@@ -33,7 +33,7 @@ export default function ProjectCard({
       </div>
 
       <div className="flex justify-between items-center ">
-        <h3 className="font-heading font-extrabold text-3xl my-3">{title}</h3>
+        <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">{title}</h3>
 
         {github && (
           <a href={github} className="relative z-8 hover:text-primary">

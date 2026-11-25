@@ -3,17 +3,18 @@ import { useTheme } from "next-themes";
 import { Button } from "./ui/button";
 import Moon from "./icons/moon";
 import Sun from "./icons/sun";
-export default function ThemeToggle() {
+export default function ThemeToggle({ className }: { className: string }) {
   const { resolvedTheme, setTheme } = useTheme();
   return (
     <Button
       size="icon-lg"
       variant="ghost"
       aria-label="Toggle theme"
+      className={className}
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
-      <Moon className={`size-9 hidden dark:block`} />
-      <Sun className={"size-9 dark:hidden"} />
+      <Moon className={`size-full hidden dark:block`} />
+      <Sun className={"size-full dark:hidden"} />
     </Button>
   );
 }
