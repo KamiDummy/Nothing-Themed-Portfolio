@@ -7,17 +7,26 @@ export default function Footer() {
     <footer className="flex h-auto flex-col items-center justify-center gap-y-3 rounded-lg p-5 text-sm md:flex-row md:justify-between md:gap-y-0">
       <div className="font-mono">© 2026 Artur Kamus</div>
       <div className="flex gap-4">
-        <a href="https://github.com/kamidummy" className="inline-flex hover:text-primary">
+        <a
+          href="https://github.com/kamidummy"
+          aria-label="GitHub"
+          className="inline-flex hover:text-primary"
+        >
           <Github />
         </a>
 
         <a
           href="https://www.linkedin.com/in/artur-kamus-3486a2451/"
+          aria-label="LinkedIn"
           className="inline-flex hover:text-primary"
         >
           <Linkedin />
         </a>
-        <a href="mailto:krosh.inci@gmail.com" className="inline-flex hover:text-primary">
+        <a
+          href="mailto:krosh.inci@gmail.com"
+          aria-label="Email"
+          className="inline-flex hover:text-primary"
+        >
           <MailIcon />
         </a>
       </div>

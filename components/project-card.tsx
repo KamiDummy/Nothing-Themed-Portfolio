@@ -40,7 +40,11 @@ export default function ProjectCard({
         <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">{title}</h3>
 
         {github && (
-          <a href={github} className="relative z-8 hover:text-primary">
+          <a
+            href={github}
+            aria-label={`${title} on GitHub`}
+            className="relative z-8 hover:text-primary"
+          >
             <Github />
           </a>
         )}
