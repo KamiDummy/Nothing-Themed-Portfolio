@@ -9,6 +9,7 @@ interface ProjectProps {
   github?: string;
   liveUrl: string;
   image_url: string;
+  eager?: boolean;
 }
 
 export default function ProjectCard({
@@ -19,6 +20,7 @@ export default function ProjectCard({
   tags,
   liveUrl,
   github,
+  eager,
 }: ProjectProps) {
   return (
     <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
@@ -26,9 +28,11 @@ export default function ProjectCard({
         <Image
           src={image_url}
           alt={alt}
-          height={550}
-          width={300}
-          className="aspect-video w-full "
+          width={1920}
+          height={1080}
+          sizes="(min-width: 768px) 50vw, 100vw"
+          loading={eager ? "eager" : "lazy"}
+          className="aspect-video w-full object-cover"
         />
       </div>
 

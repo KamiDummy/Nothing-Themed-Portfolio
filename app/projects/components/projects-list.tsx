@@ -56,11 +56,12 @@ export default function ProjectsList() {
 
   return (
     <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {projects.map(({ title, description, tags, github, liveUrl, image_url }) => (
+      {projects.map(({ title, description, tags, github, liveUrl, image_url, alt }, index) => (
         <ProjectCard
+          eager={index < 3}
           title={title}
           description={description}
-          alt={title}
+          alt={alt}
           image_url={image_url}
           tags={tags}
           key={title}
