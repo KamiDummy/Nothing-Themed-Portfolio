@@ -8,7 +8,6 @@ export default function Footer() {
       <div className="font-mono">© 2026 Artur Kamus</div>
       <div className="flex gap-4">
         <a href="https://github.com/kamidummy" className="inline-flex hover:text-primary">
-          {/* ADD Resume */}
           <Github />
         </a>
 
