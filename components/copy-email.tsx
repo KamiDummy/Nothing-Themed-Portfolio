@@ -16,11 +16,11 @@ export default function CopyEmail() {
   }
 
   return (
-    <a className="inline-flex hover:text-primary cursor-pointer" onClick={copyEmail}>
+    <button type="button" className="inline-flex hover:text-primary" onClick={copyEmail}>
       <MailIcon className="mr-2" />
-      <span className="font-extrabold ml-1 font-2xl font-heading">
+      <span aria-live="polite" className="font-extrabold ml-1 font-heading">
         {copied ? "Copied!" : "Email"}
       </span>
-    </a>
+    </button>
   );
 }
