@@ -6,13 +6,14 @@ export default function CopyEmail() {
   const [copied, setCopied] = useState(false);
   const email = "krosh.inci@gmail.com";
 
-  function copyEmail() {
-    setCopied(true);
-    navigator.clipboard.writeText(email);
-
-    setTimeout(() => {
-      setCopied(false);
-    }, 1000);
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopied(true);
+      setTimeout(() => {
+        setCopied(false);
+      }, 1000);
+    } catch {}
   }
 
   return (
