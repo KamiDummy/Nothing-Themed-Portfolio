@@ -23,7 +23,7 @@ export default function ProjectCard({
   eager,
 }: ProjectProps) {
   return (
-    <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl focus:outline-none  p-5">
+    <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl has-focus-visible:ring-2 has-focus-visible:ring-ring  p-5">
       <div className="overflow-hidden ">
         <Image
           src={image_url}
@@ -37,7 +37,11 @@ export default function ProjectCard({
       </div>
 
       <div className="flex justify-between items-center ">
-        <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">{title}</h3>
+        <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
+          <a href={liveUrl} className="after:absolute after:inset-0 ">
+            {title}
+          </a>
+        </h3>
 
         {github && (
           <a
@@ -58,7 +62,6 @@ export default function ProjectCard({
           </span>
         ))}
       </div>
-      <a href={liveUrl} className="hover:text-primary after:absolute after:inset-0"></a>
     </div>
   );
 }
