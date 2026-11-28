@@ -1,6 +1,6 @@
 import * as React from "react";
 const Github = ({ dot = 6.25, ...props }: React.SVGProps<SVGSVGElement> & { dot?: number }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 126 126" {...props}>
+  <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 126 126" aria-hidden="true" {...props}>
     <circle cx={49} cy={7} r={dot} fill="currentColor" />
     <circle cx={63} cy={7} r={dot} fill="currentColor" />
     <circle cx={77} cy={7} r={dot} fill="currentColor" />
