@@ -19,8 +19,7 @@ export default function ProjectGrid() {
           description="nothing themed portfolio website written in next.js"
           title="Nothing Portfolio"
           tags={["next.js", "tailwind"]}
-          liveUrl="#"
-          github="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
+          liveUrl="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
         />
         <ProjectCard
           image_url="/projects/snoopify.webp"
