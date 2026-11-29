@@ -1,5 +1,5 @@
 import Link from "next/link";
-import AchievementCard from "./achievement-card";
+import AchievementCard from "@/components/achievements/achievement-card";
 
 export default function AchievementGrid() {
   return (

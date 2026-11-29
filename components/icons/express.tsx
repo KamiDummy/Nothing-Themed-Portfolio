@@ -1,6 +1,6 @@
 import * as React from "react";
 const Express = ({ dot = 6.25, ...props }: React.SVGProps<SVGSVGElement> & { dot?: number }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 154" {...props}>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 154" aria-hidden="true" {...props}>
     <circle cx={21} cy={49} r={dot} fill="currentColor" />
     <circle cx={35} cy={49} r={dot} fill="currentColor" />
     <circle cx={77} cy={49} r={dot} fill="currentColor" />

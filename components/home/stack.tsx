@@ -1,12 +1,12 @@
-import Express from "./icons/express";
-import FastApi from "./icons/fastapi";
-import Mongo from "./icons/mongo";
-import NextJs from "./icons/nextjs";
-import Postgres from "./icons/postgres";
-import ReactIcon from "./icons/react";
-import Tailwind from "./icons/tailwind";
-import TypeScript from "./icons/typescript";
-import StackBox from "./stack-box";
+import Express from "@/components/icons/express";
+import FastApi from "@/components/icons/fastapi";
+import Mongo from "@/components/icons/mongo";
+import NextJs from "@/components/icons/nextjs";
+import Postgres from "@/components/icons/postgres";
+import ReactIcon from "@/components/icons/react";
+import Tailwind from "@/components/icons/tailwind";
+import TypeScript from "@/components/icons/typescript";
+import StackBox from "@/components/home/stack-box";
 
 export default function Stack() {
   return (

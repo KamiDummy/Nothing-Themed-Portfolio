@@ -1,17 +1,15 @@
-import ProjectCard from "@/components/project-card";
-import type { Project } from "@/app/types";
+import ProjectCard from "@/components/projects/project-card";
+import type { Project } from "@/types";
 
 export default function ProjectsList() {
   const projects: Project[] = [
     {
       image_url: "/projects/portfolio.webp",
       alt: "portfolio website preview",
-      description:
-        "nothing themed portfolio website, written in next.js without any ai written code",
+      description: "nothing themed portfolio website written in next.js",
       title: "Nothing Portfolio",
       tags: ["next.js", "tailwind"],
-      liveUrl: "#",
-      github: "https://github.com/KamiDummy/Nothing-Themed-Portfolio",
+      liveUrl: "https://github.com/KamiDummy/Nothing-Themed-Portfolio",
     },
     {
       image_url: "/projects/snoopify.webp",
@@ -28,7 +26,7 @@ export default function ProjectsList() {
       description:
         "Blog app made in fastapi, using postgres and serving jinja2 html templates, auth, file uploads, pagination, aws s3 and tests ",
       alt: "Blog app preview",
-      tags: ["fastapi, postgres", "sqlalchemy", "jinja2", "aws"],
+      tags: ["fastapi", "postgres", "sqlalchemy", "jinja2", "aws"],
       github: "https://github.com/KamiDummy/blog_app",
       liveUrl: "https://blog.kamidummy.com",
       image_url: "/projects/blog.webp",
@@ -56,11 +54,12 @@ export default function ProjectsList() {
 
   return (
     <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {projects.map(({ title, description, tags, github, liveUrl, image_url }) => (
+      {projects.map(({ title, description, tags, github, liveUrl, image_url, alt }, index) => (
         <ProjectCard
+          eager={index < 3}
           title={title}
           description={description}
-          alt={title}
+          alt={alt}
           image_url={image_url}
           tags={tags}
           key={title}

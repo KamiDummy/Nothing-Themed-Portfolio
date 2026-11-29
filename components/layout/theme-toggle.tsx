@@ -1,8 +1,8 @@
 "use client";
 import { useTheme } from "next-themes";
-import { Button } from "./ui/button";
-import Moon from "./icons/moon";
-import Sun from "./icons/sun";
+import { Button } from "@/components/ui/button";
+import Moon from "@/components/icons/moon";
+import Sun from "@/components/icons/sun";
 export default function ThemeToggle({ className }: { className: string }) {
   const { resolvedTheme, setTheme } = useTheme();
   return (

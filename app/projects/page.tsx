@@ -1,5 +1,11 @@
 import ProjectsList from "./components/projects-list";
+import type { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Full-stack web projects by Artur Kamus, built with React, Next.js, Express and FastAPI.",
+};
 export default function Projects() {
   return (
     <main className="flex-1 px-0 py-8 md:px-5">

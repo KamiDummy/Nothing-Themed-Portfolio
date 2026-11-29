@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Artur Kamus | Portfolio
 
-## Getting Started
+My personal portfolio: a dot-matrix site inspired by the design language of [Nothing](https://nothing.tech). It shows my projects, education and certifications.
 
-First, run the development server:
+**Live site:** [arturkamus.dev](https://arturkamus.dev)
+
+![Home page with a short introduction and a grid of technology icons, in white and red dot-matrix text on a dark background](app/opengraph-image.png)
+
+## Features
+
+- **Dot-matrix style:** SVG icons made of dots, a dotted background grid, and the Doto font
+- **Light and dark themes:** follows the system setting, with a manual toggle
+- **Responsive:** layouts for phone, tablet and desktop
+
+## Built with
+
+- [Next.js 16](https://nextjs.org) (App Router) and [React 19](https://react.dev)
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS 4](https://tailwindcss.com)
+
+## Run it locally
+
+You need Node.js 22 or newer.
 
 ```bash
+git clone https://github.com/KamiDummy/Nothing-Themed-Portfolio.git
+cd Nothing-Themed-Portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command         | What it does                          |
+| --------------- | ------------------------------------- |
+| `npm run dev`   | Starts the development server         |
+| `npm run build` | Creates a production build            |
+| `npm run start` | Serves the production build           |
+| `npm run lint`  | Runs ESLint, with accessibility rules |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+```
+app/             Routes, metadata, icons and global styles
+components/
+  achievements/  Achievement cards and grid
+  home/          Hero, social links and tech stack
+  icons/         Dot-matrix SVG icons
+  layout/        Header, footer, navigation and theme toggle
+  projects/      Project cards and grid
+  providers/     Theme provider
+  ui/            Shared UI elements
+lib/             Site URL and helper functions
+public/          Project screenshots, certificates and resume
+types/           Shared TypeScript types
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Credits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Design inspired by [Nothing](https://nothing.tech). This is a personal project and is not affiliated with Nothing.
+- Fonts: [Doto](https://fonts.google.com/specimen/Doto) and [Geist and Geist Mono](https://vercel.com/font)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[GitHub](https://github.com/kamidummy) · [LinkedIn](https://www.linkedin.com/in/arturkamus/)

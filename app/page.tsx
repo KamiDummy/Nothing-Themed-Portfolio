@@ -1,7 +1,7 @@
-import Hero from "@/components/hero";
-import ProjectGrid from "@/components/project-grid";
-import Stack from "@/components/stack";
-import AchievementGrid from "@/components/achievement-grid";
+import Hero from "@/components/home/hero";
+import ProjectGrid from "@/components/projects/project-grid";
+import Stack from "@/components/home/stack";
+import AchievementGrid from "@/components/achievements/achievement-grid";
 
 export default function Home() {
   return (
