@@ -28,7 +28,7 @@ export default function ProjectsList() {
       description:
         "Blog app made in fastapi, using postgres and serving jinja2 html templates, auth, file uploads, pagination, aws s3 and tests ",
       alt: "Blog app preview",
-      tags: ["fastapi, postgres", "sqlalchemy", "jinja2", "aws"],
+      tags: ["fastapi", "postgres", "sqlalchemy", "jinja2", "aws"],
       github: "https://github.com/KamiDummy/blog_app",
       liveUrl: "https://blog.kamidummy.com",
       image_url: "/projects/blog.webp",
