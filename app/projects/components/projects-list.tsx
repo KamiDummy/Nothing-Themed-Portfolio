@@ -6,7 +6,7 @@ export default function ProjectsList() {
     {
       image_url: "/projects/portfolio.webp",
       alt: "portfolio website preview",
-      description: "nothing themed portfolio website written in next.js ",
+      description: "nothing themed portfolio website written in next.js",
       title: "Nothing Portfolio",
       tags: ["next.js", "tailwind"],
       liveUrl: "#",
