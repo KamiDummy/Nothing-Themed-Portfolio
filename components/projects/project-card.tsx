@@ -15,7 +15,7 @@ export default function ProjectCard({
   eager,
 }: ProjectCardProps) {
   return (
-    <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl has-focus-visible:ring-2 has-focus-visible:ring-ring  p-5">
+    <div className=" relative bg-card hover:border-foreground border-card flex flex-col border hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl has-focus-visible:ring-2 has-focus-visible:ring-ring  p-5">
       <div className="overflow-hidden ">
         <Image
           src={image_url}
@@ -53,8 +53,8 @@ export default function ProjectCard({
         )}
       </div>
 
-      <p>{description}</p>
-      <div className="mt-3">
+      <p className="mb-3">{description}</p>
+      <div className="mt-auto">
         {tags.map((tag) => (
           <span className="text-xs font-mono" key={tag}>
             {tag + " "}
