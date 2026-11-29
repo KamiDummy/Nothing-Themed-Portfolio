@@ -17,7 +17,6 @@ My personal portfolio: a dot-matrix site inspired by the design language of [Not
 - [Next.js 16](https://nextjs.org) (App Router) and [React 19](https://react.dev)
 - [TypeScript](https://www.typescriptlang.org)
 - [Tailwind CSS 4](https://tailwindcss.com)
-- [next-themes](https://github.com/pacocoursey/next-themes) for light and dark mode
 
 ## Run it locally
 
