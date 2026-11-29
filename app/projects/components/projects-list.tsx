@@ -15,7 +15,7 @@ export default function ProjectsList() {
       image_url: "/projects/snoopify.webp",
       alt: "snoopify preview",
       description:
-        "Spotify themed music app, with music playback, realtime music activity and chat between users ",
+        "spotify themed music app, with music playback, realtime music activity and chat between users ",
       title: "Snoopify",
       tags: ["express", "react", "socketio", "mongodb", "shadcn", "clerk"],
       liveUrl: "https://snoopify.kamidummy.com",
@@ -24,7 +24,7 @@ export default function ProjectsList() {
     {
       title: "Blog App",
       description:
-        "Blog app made in fastapi, using postgres and serving jinja2 html templates, auth, file uploads, pagination, aws s3 and tests ",
+        "blog app made in fastapi, using postgres and serving jinja2 html templates, auth, file uploads, pagination, aws s3 and tests ",
       alt: "Blog app preview",
       tags: ["fastapi", "postgres", "sqlalchemy", "jinja2", "aws"],
       github: "https://github.com/KamiDummy/blog_app",
@@ -33,7 +33,7 @@ export default function ProjectsList() {
     },
     {
       title: "Adventure Game",
-      description: "A simple adventure game that utilizes ai to generate adventures on the go",
+      description: "a simple adventure game that utilizes ai to generate adventures on the go",
       tags: ["fastapi", "react", "langchain", "sqlalchemy"],
       github: "https://github.com/KamiDummy/adventure_game_ai",
       liveUrl: "https://adventure.kamidummy.com",
@@ -43,7 +43,7 @@ export default function ProjectsList() {
     {
       title: "NotALawyer",
       description:
-        "An application that uses self hosted ai to read an uploaded document, query the law vector database and reference it in the document",
+        "an application that uses self hosted ai to read an uploaded document, query the law vector database and reference it in the document",
       tags: ["fastapi", "react", "postgres", "pgvector"],
       github: "https://github.com/KamiDummy/amd-act-3",
       liveUrl: "https://amd.kamidummy.com",

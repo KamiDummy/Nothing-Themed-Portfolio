@@ -24,7 +24,7 @@ export default function ProjectGrid() {
         <ProjectCard
           image_url="/projects/snoopify.webp"
           alt="snoopify preview"
-          description="Spotify themed music app, with music playback, realtime music activity and chat between users "
+          description="spotify themed music app, with music playback, realtime music activity and chat between users "
           title="Snoopify"
           tags={["express", "react", "socketio", "mongodb", "shadcn", "clerk"]}
           liveUrl="https://snoopify.kamidummy.com"
