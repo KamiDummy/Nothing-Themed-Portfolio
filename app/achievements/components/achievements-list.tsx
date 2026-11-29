@@ -1,6 +1,5 @@
 import { Achievement } from "@/app/types";
 import AchievementCard from "@/components/achievement-card";
-import PixelSeparator from "@/components/pixel-separator";
 
 export default function AchievementsList() {
   const education: Achievement[] = [
