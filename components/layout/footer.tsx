@@ -25,7 +25,7 @@ export default function Footer() {
           <Linkedin />
         </a>
         <a
-          href="mailto:krosh.inci@gmail.com"
+          href="mailto:contact@arturkamus.dev"
           aria-label="Email"
           className="inline-flex hover:text-primary"
         >

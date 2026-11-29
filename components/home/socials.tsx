@@ -29,7 +29,7 @@ export default function Socials() {
       <PixelSeparator orientation="vertical" />
 
       <a
-        href="https://www.linkedin.com/in/artur-kamus-3486a2451/"
+        href="https://www.linkedin.com/in/arturkamus/"
         className="inline-flex hover:text-primary"
         target="_blank"
       >

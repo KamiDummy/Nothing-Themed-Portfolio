@@ -4,7 +4,7 @@ import MailIcon from "@/components/icons/mail";
 
 export default function CopyEmail() {
   const [copied, setCopied] = useState(false);
-  const email = "krosh.inci@gmail.com";
+  const email = "contact@arturkamus.dev";
 
   async function copyEmail() {
     try {
