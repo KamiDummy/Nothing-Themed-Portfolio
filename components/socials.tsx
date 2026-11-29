@@ -24,7 +24,7 @@ export default function Socials() {
         className="inline-flex hover:text-primary"
       >
         <Github className="mr-2" />
-        <span className=" ml-1 font-2xl font-extrabold font-heading">Github</span>
+        <span className=" ml-1 font-extrabold font-heading">Github</span>
       </a>
       <PixelSeparator orientation="vertical" />
 
@@ -34,7 +34,7 @@ export default function Socials() {
         target="_blank"
       >
         <Linkedin className="mr-2" />
-        <span className="font-extrabold ml-1 font-2xl font-heading">LinkedIn</span>
+        <span className="font-extrabold ml-1 font-heading">LinkedIn</span>
       </a>
       <PixelSeparator orientation="vertical" />
       <CopyEmail />
