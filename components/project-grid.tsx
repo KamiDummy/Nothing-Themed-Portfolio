@@ -1,6 +1,5 @@
 import Link from "next/link";
 import ProjectCard from "./project-card";
-// TODO: add better styling and interactivity
 export default function ProjectGrid() {
   return (
     <section>
