@@ -11,6 +11,7 @@ export default function Footer() {
           href="https://github.com/kamidummy"
           aria-label="GitHub"
           target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex hover:text-primary"
         >
           <Github />
@@ -20,6 +21,7 @@ export default function Footer() {
           href="https://www.linkedin.com/in/artur-kamus-3486a2451/"
           aria-label="LinkedIn"
           target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex hover:text-primary"
         >
           <Linkedin />
