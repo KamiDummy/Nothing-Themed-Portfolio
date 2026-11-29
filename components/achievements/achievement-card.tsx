@@ -1,11 +1,6 @@
-interface AchievementProps {
-  year: string;
-  title: string;
-  issuer: string;
-  liveUrl: string;
-}
+import type { Achievement } from "@/types";
 
-export default function AchievementCard({ year, title, issuer, liveUrl }: AchievementProps) {
+export default function AchievementCard({ year, title, issuer, liveUrl }: Achievement) {
   return (
     <a
       href={liveUrl}
@@ -16,8 +11,8 @@ export default function AchievementCard({ year, title, issuer, liveUrl }: Achiev
       <h2 className="text-2xl sm:text-3xl  font-heading font-extrabold">{title}</h2>
       <div className="flex justify-between">
         <p>{issuer}</p>
-        <p className="font-mono">{year}</p>
       </div>
     </a>
   );
 }
+<p className="font-mono">{year}</p>;

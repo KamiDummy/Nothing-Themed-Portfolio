@@ -1,16 +1,8 @@
 import Image from "next/image";
 import Github from "@/components/icons/github";
+import type { Project } from "@/types";
 
-interface ProjectProps {
-  title: string;
-  alt: string;
-  description: string;
-  tags: string[];
-  github?: string;
-  liveUrl: string;
-  image_url: string;
-  eager?: boolean;
-}
+type ProjectCardProps = Project & { eager?: boolean };
 
 export default function ProjectCard({
   image_url,
@@ -21,7 +13,7 @@ export default function ProjectCard({
   liveUrl,
   github,
   eager,
-}: ProjectProps) {
+}: ProjectCardProps) {
   return (
     <div className=" relative bg-card hover:border-foreground border-card  border  block hover:scale-101 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl has-focus-visible:ring-2 has-focus-visible:ring-ring  p-5">
       <div className="overflow-hidden ">
