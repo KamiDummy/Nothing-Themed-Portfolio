@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import MailIcon from "./icons/mail";
+import MailIcon from "@/components/icons/mail";
 
 export default function CopyEmail() {
   const [copied, setCopied] = useState(false);

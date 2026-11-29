@@ -1,5 +1,5 @@
 import Link from "next/link";
-import ProjectCard from "./project-card";
+import ProjectCard from "@/components/projects/project-card";
 export default function ProjectGrid() {
   return (
     <section>

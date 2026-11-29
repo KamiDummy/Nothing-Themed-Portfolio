@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Github from "./icons/github";
+import Github from "@/components/icons/github";
 
 interface ProjectProps {
   title: string;

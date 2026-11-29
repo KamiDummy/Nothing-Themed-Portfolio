@@ -1,4 +1,4 @@
-import Socials from "./socials";
+import Socials from "@/components/home/socials";
 
 export default function Hero() {
   return (

@@ -1,5 +1,5 @@
-import { Achievement } from "@/app/types";
-import AchievementCard from "@/components/achievement-card";
+import { Achievement } from "@/types";
+import AchievementCard from "@/components/achievements/achievement-card";
 
 export default function AchievementsList() {
   const education: Achievement[] = [

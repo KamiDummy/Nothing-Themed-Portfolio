@@ -1,6 +1,6 @@
-import Github from "./icons/github";
-import Linkedin from "./icons/linkedin";
-import MailIcon from "./icons/mail";
+import Github from "@/components/icons/github";
+import Linkedin from "@/components/icons/linkedin";
+import MailIcon from "@/components/icons/mail";
 
 export default function Footer() {
   return (

@@ -1,10 +1,10 @@
-import Github from "./icons/github";
-import Linkedin from "./icons/linkedin";
-import CopyEmail from "./copy-email";
-import PixelSeparator from "./pixel-separator";
-import Download from "./icons/download";
-import { buttonVariants } from "./ui/button";
-import { cn } from "cn";
+import Github from "@/components/icons/github";
+import Linkedin from "@/components/icons/linkedin";
+import CopyEmail from "@/components/home/copy-email";
+import PixelSeparator from "@/components/ui/pixel-separator";
+import Download from "@/components/icons/download";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export default function Socials() {
   return (

@@ -1,5 +1,5 @@
-import ProjectCard from "@/components/project-card";
-import type { Project } from "@/app/types";
+import ProjectCard from "@/components/projects/project-card";
+import type { Project } from "@/types";
 
 export default function ProjectsList() {
   const projects: Project[] = [

@@ -1,5 +1,5 @@
-import ThemeToggle from "./theme-toggle";
-import NavLink from "./nav-link";
+import ThemeToggle from "@/components/layout/theme-toggle";
+import NavLink from "@/components/layout/nav-link";
 
 export default function Header() {
   return (
