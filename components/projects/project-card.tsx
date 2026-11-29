@@ -38,7 +38,12 @@ export default function ProjectCard({
 
       <div className="flex justify-between items-center ">
         <h2 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
-          <a href={liveUrl} className="after:absolute after:inset-0 ">
+          <a
+            href={liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="after:absolute after:inset-0 "
+          >
             {title}
           </a>
         </h2>
