@@ -43,6 +43,8 @@ export default function ProjectCard({
         {github && (
           <a
             href={github}
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label={`${title} on GitHub`}
             className="relative z-8 hover:text-primary"
           >
