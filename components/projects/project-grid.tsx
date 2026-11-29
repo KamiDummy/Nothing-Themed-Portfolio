@@ -16,7 +16,7 @@ export default function ProjectGrid() {
         <ProjectCard
           image_url="/projects/portfolio.webp"
           alt="portfolio website preview"
-          description="nothing themed portfolio website, written in next.js without any ai written code"
+          description="nothing themed portfolio website written in next.js without"
           title="Nothing Portfolio"
           tags={["next.js", "tailwind"]}
           liveUrl="#"
