@@ -1,7 +1,11 @@
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "cn";
 import Link from "next/link";
+import type { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Page Not Found",
+};
 export default function NotFound() {
   return (
     <main className="flex-1 items-center justify-center flex px-0 py-8 md:px-5">
