@@ -37,11 +37,11 @@ export default function ProjectCard({
       </div>
 
       <div className="flex justify-between items-center ">
-        <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
+        <h2 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
           <a href={liveUrl} className="after:absolute after:inset-0 ">
             {title}
           </a>
-        </h3>
+        </h2>
 
         {github && (
           <a
