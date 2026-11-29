@@ -10,6 +10,7 @@ export default function Footer() {
         <a
           href="https://github.com/kamidummy"
           aria-label="GitHub"
+          target="_blank"
           className="inline-flex hover:text-primary"
         >
           <Github />
@@ -18,6 +19,7 @@ export default function Footer() {
         <a
           href="https://www.linkedin.com/in/artur-kamus-3486a2451/"
           aria-label="LinkedIn"
+          target="_blank"
           className="inline-flex hover:text-primary"
         >
           <Linkedin />
