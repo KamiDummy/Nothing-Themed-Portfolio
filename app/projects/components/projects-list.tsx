@@ -4,6 +4,17 @@ import type { Project } from "@/types";
 export default function ProjectsList() {
   const projects: Project[] = [
     {
+      title: "NotALawyer",
+      description:
+        "an application that uses self hosted ai to read an uploaded document, query the law vector database and reference it in the document, made in a team for the AMD Developer Hackathon Act III",
+      tags: ["fastapi", "react", "postgres", "pgvector"],
+      github: "https://github.com/KamiDummy/amd-act-3",
+      liveUrl:
+        "https://lablab.build/ai-hackathons/amd-developer-hackathon-act-iii/tigran-arturovich/notalawyer",
+      alt: "NotALawyer preview",
+      image_url: "/projects/notalawyer.webp",
+    },
+    {
       image_url: "/projects/portfolio.webp",
       alt: "portfolio website preview",
       description: "nothing themed portfolio website written in next.js",
@@ -39,17 +50,6 @@ export default function ProjectsList() {
       liveUrl: "https://adventure.kamidummy.com",
       alt: "adventure game preview",
       image_url: "/projects/adventure.webp",
-    },
-    {
-      title: "NotALawyer",
-      description:
-        "an application that uses self hosted ai to read an uploaded document, query the law vector database and reference it in the document",
-      tags: ["fastapi", "react", "postgres", "pgvector"],
-      github: "https://github.com/KamiDummy/amd-act-3",
-      liveUrl:
-        "https://lablab.build/ai-hackathons/amd-developer-hackathon-act-iii/tigran-arturovich/notalawyer",
-      alt: "NotALawyer preview",
-      image_url: "/projects/notalawyer.webp",
     },
   ];
 
