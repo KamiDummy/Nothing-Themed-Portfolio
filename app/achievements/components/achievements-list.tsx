@@ -10,7 +10,7 @@ export default function AchievementsList() {
       year: "2026",
     },
     {
-      title: "Dean Honour Letters",
+      title: "Dean Honour Letter x3",
       liveUrl: "/achievements/dean_letters.pdf",
       issuer: "George Brown Polytechnic",
       year: "2024-2026",
