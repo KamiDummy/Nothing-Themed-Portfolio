@@ -21,10 +21,10 @@ export default function AchievementGrid() {
           year="2026"
         />
         <AchievementCard
-          title="AMD AI Hackathon"
-          liveUrl="https://lablab.build/u/@KamiDummy/ai-hackathons/amd-developer-hackathon-act-iii/certificate"
+          title="Deans Honour Letter x3"
+          liveUrl="/achievements/dean_letters.pdf"
           year="2026"
-          issuer="LabLab"
+          issuer="George Brown Polytechnic"
         />
       </div>
     </section>
