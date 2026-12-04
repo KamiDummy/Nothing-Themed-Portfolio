@@ -14,6 +14,7 @@ export default function ProjectGrid() {
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
+          eager
           image_url="/projects/portfolio.webp"
           alt="portfolio website preview"
           description="nothing themed portfolio website written in next.js"
@@ -22,6 +23,7 @@ export default function ProjectGrid() {
           liveUrl="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
         />
         <ProjectCard
+          eager
           image_url="/projects/snoopify.webp"
           alt="snoopify preview"
           description="spotify themed music app, with music playback, realtime music activity and chat between users "
