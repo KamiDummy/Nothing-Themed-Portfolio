@@ -15,12 +15,13 @@ export default function ProjectGrid() {
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
           eager
-          image_url="/projects/portfolio.webp"
-          alt="portfolio website preview"
-          description="nothing themed portfolio website written in next.js"
-          title="Nothing Portfolio"
-          tags={["next.js", "tailwind"]}
-          liveUrl="https://github.com/KamiDummy/Nothing-Themed-Portfolio"
+          image_url="/projects/lovdle.webp"
+          alt="lovdle preview"
+          description="a daily word game where every answer is a compliment, with accounts, automated tests and deploys, and ai hints coming soon"
+          title="Lovdle"
+          tags={["next.js", "express", "postgres", "prisma", "docker"]}
+          liveUrl="https://lovdle.kamidummy.com"
+          github="https://github.com/KamiDummy/Lovdle"
         />
         <ProjectCard
           eager
