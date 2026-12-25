@@ -1,8 +1,18 @@
 import ProjectCard from "@/components/projects/project-card";
-import type { Project } from "@/types";
+import type { OpenSourceProject } from "@/types";
 
 export default function ProjectsList() {
-  const projects: Project[] = [
+  const projects: OpenSourceProject[] = [
+    {
+      title: "Lovdle",
+      description:
+        "a daily word game where every answer is a compliment, with accounts, automated tests and deploys, and ai hints coming soon",
+      tags: ["next.js", "express", "postgres", "prisma", "docker"],
+      github: "https://github.com/KamiDummy/Lovdle",
+      liveUrl: "https://lovdle.kamidummy.com",
+      alt: "lovdle preview",
+      image_url: "/projects/lovdle.webp",
+    },
     {
       title: "NotALawyer",
       description:

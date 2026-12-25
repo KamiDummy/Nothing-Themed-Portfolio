@@ -1,4 +1,4 @@
-export type Project = {
+export type OpenSourceProject = {
   title: string;
   alt: string;
   description: string;
@@ -6,6 +6,15 @@ export type Project = {
   github?: string;
   liveUrl: string;
   image_url: string;
+};
+
+export type ProfessionalProject = {
+  title: string;
+  year: string;
+  description: string;
+  details: { label: string; text: string }[];
+  tags: string[];
+  liveUrl?: string;
 };
 
 export type Achievement = {

@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Github from "@/components/icons/github";
-import type { Project } from "@/types";
+import type { OpenSourceProject } from "@/types";
 
-type ProjectCardProps = Project & { eager?: boolean };
+type ProjectCardProps = OpenSourceProject & { eager?: boolean };
 
 export default function ProjectCard({
   image_url,
@@ -29,7 +29,7 @@ export default function ProjectCard({
       </div>
 
       <div className="flex justify-between items-center ">
-        <h2 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
+        <h3 className="font-heading font-extrabold text-2xl sm:text-3xl my-3">
           <a
             href={liveUrl}
             target="_blank"
@@ -38,7 +38,7 @@ export default function ProjectCard({
           >
             {title}
           </a>
-        </h2>
+        </h3>
 
         {github && (
           <a
