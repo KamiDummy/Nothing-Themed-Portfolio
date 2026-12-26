@@ -8,9 +8,8 @@ export default function Hero() {
       </h1>
       <p className="font-heading text-lg font-extrabold leading-relaxed max-w-prose">
         i&apos;m a <span className="text-primary font-extrabold">full-stack developer</span> in{" "}
-        <span className="text-primary font-extrabold">toronto</span> and a recent george brown
-        polytechnic graduate. i like figuring out how things work by{" "}
-        <span className="text-primary font-extrabold">building my own</span>.
+        <span className="text-primary font-extrabold">toronto</span>, a recent graduate and an all-around{" "}
+        <span className="text-primary font-extrabold">nerd</span>.
       </p>
       <Socials />
     </section>
